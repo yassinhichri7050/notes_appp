@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-// Use the top-level screen files where HomeScreen and NotesScreen are defined
 import 'package:notes_app/home_screen.dart';
 import 'package:notes_app/notes_screen.dart';
 
